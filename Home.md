@@ -1,6 +1,6 @@
 Welcome to the PV245-vocabulary_recommender wiki!
 
-How to install Ruby:
+How to install Ruby on Windows:
 - download ruby installer from http://rubyinstaller.org/
 - install it
 - run this command: $ gem install bundler
