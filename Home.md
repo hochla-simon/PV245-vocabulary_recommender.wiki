@@ -1,0 +1,7 @@
+Welcome to the PV245-vocabulary_recommender wiki!
+
+How to install Ruby:
+- download ruby installer from http://rubyinstaller.org/
+- install it
+- run this command: $ gem install bundler
+- inside PV245-vocabulary_recommender/vocabularyrecommender/ run this command: $ bundle install
