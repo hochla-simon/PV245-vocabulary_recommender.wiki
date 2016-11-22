@@ -6,4 +6,4 @@ How to install Ruby on Windows:
 - run this command: $ gem install bundler
 - inside PV245-vocabulary_recommender/vocabularyrecommender/ run this command: $ bundle install
 - in case of any problem 
-   use google or https://youtu.be/dwjFnQfISto
+   use google or https://youtu.be/dwjFnQfISto or https://gist.github.com/luislavena/f064211759ee0f806c88
